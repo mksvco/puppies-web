@@ -11,9 +11,9 @@
 <meta property="og:description" content="Sync your Mac's Music playlists to your Android phone.">
 <meta property="og:image" content="https://ilikepuppies.com/icon.png">
 <style>
-  :root { color-scheme: light dark; --bg: #fff; --text: #14233a; --soft: #56657b; --blue: #1f66cf; --on-blue: #fff; }
+  :root { color-scheme: light dark; --bg: #fff; --text: #000; --soft: #565a4e; --button: #000; --on-button: #c8fc07; }
   @media (prefers-color-scheme: dark) {
-    :root { --bg: #0e1622; --text: #eef4fc; --soft: #a3b2c7; --blue: #8fd8ff; --on-blue: #0e1622; }
+    :root { --bg: #0d0f08; --text: #f6f8ee; --soft: #abb09d; --button: #c8fc07; --on-button: #000; }
   }
   * { box-sizing: border-box; margin: 0; }
   body {
@@ -28,8 +28,8 @@
   .get { display: flex; flex-wrap: wrap; gap: 24px 16px; margin-top: 36px; }
   .get div { flex: 1 1 200px; }
   a {
-    display: block; padding: 13px 20px; border: 2px solid var(--blue); border-radius: 14px;
-    background: var(--blue); color: var(--on-blue); font-weight: 600; text-decoration: none;
+    display: block; padding: 13px 20px; border: 2px solid var(--button); border-radius: 14px;
+    background: var(--button); color: var(--on-button); font-weight: 600; text-decoration: none;
   }
   a:hover { text-decoration: underline; }
   a:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
