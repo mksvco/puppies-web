@@ -1,4 +1,4 @@
-# ilovepuppies.com
+# ilikepuppies.com
 
 One static page, no build step. GitHub Pages serves the `main` branch.
 
