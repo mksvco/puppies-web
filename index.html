@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Puppies!</title>
+<meta name="description" content="Sync your Mac's Music playlists to your Android phone.">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta property="og:title" content="Puppies!">
+<meta property="og:description" content="Sync your Mac's Music playlists to your Android phone.">
+<meta property="og:image" content="https://ilovepuppies.com/icon.png">
+<style>
+  :root { color-scheme: light dark; --bg: #fff; --text: #14233a; --soft: #56657b; --blue: #1f66cf; --on-blue: #fff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0e1622; --text: #eef4fc; --soft: #a3b2c7; --blue: #8fd8ff; --on-blue: #0e1622; }
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    min-height: 100vh; min-height: 100svh; display: grid; place-items: center; padding: 32px 20px;
+    background: var(--bg); color: var(--text); text-align: center;
+    font: 18px/1.5 ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
+  }
+  main { width: 100%; max-width: 480px; }
+  img { width: 144px; height: 144px; }
+  h1 { margin-top: 20px; font-size: 48px; line-height: 1.1; }
+  p { margin-top: 12px; color: var(--soft); text-wrap: balance; }
+  .get { display: flex; flex-wrap: wrap; gap: 24px 16px; margin-top: 36px; }
+  .get div { flex: 1 1 200px; }
+  a {
+    display: block; padding: 13px 20px; border: 2px solid var(--blue); border-radius: 14px;
+    background: var(--blue); color: var(--on-blue); font-weight: 600; text-decoration: none;
+  }
+  a:hover { text-decoration: underline; }
+  a:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+  small { display: block; margin-top: 8px; font-size: 14px; color: var(--soft); }
+</style>
+</head>
+<body>
+<main>
+  <img src="icon.png" alt="" width="144" height="144">
+  <h1>Puppies!</h1>
+  <p>Sync your Mac's Music playlists to your Android phone, over USB or Wi-Fi.</p>
+  <div class="get">
+    <div>
+      <a href="Puppies.dmg" download>Download for Mac</a>
+      <small>macOS 14 or later</small>
+    </div>
+    <div>
+      <!-- Temporary: this page is a 404 until the app is public on Google Play. -->
+      <a href="https://play.google.com/store/apps/details?id=co.mksv.puppies">Get it on Google Play</a>
+      <small>Android 13 or later</small>
+    </div>
+  </div>
+</main>
+</body>
+</html>
