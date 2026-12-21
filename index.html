@@ -27,12 +27,14 @@
   p { margin-top: 12px; color: var(--soft); text-wrap: balance; }
   .get { display: flex; flex-wrap: wrap; gap: 24px 16px; margin-top: 36px; }
   .get div { flex: 1 1 200px; }
-  a {
+  .get a {
     display: block; padding: 13px 20px; border: 2px solid var(--button); border-radius: 14px;
     background: var(--button); color: var(--on-button); font-weight: 600; text-decoration: none;
   }
-  a:hover { text-decoration: underline; }
+  .get a:hover { text-decoration: underline; }
   a:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+  footer { margin-top: 40px; font-size: 14px; }
+  footer a { color: var(--soft); }
   small { display: block; margin-top: 8px; font-size: 14px; color: var(--soft); }
 </style>
 </head>
@@ -51,6 +53,7 @@
       <small>Android 13 or later. Open the file to install it; your phone may ask you to allow apps from your browser.</small>
     </div>
   </div>
+  <footer><a href="/privacy">Privacy</a></footer>
 </main>
 </body>
 </html>
